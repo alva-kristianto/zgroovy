@@ -1,4 +1,4 @@
-package com.catatantech.re.zgroovy;
+package com.catatantech.zgroovy;
 
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
