@@ -4,11 +4,14 @@
  */
 package com.catatantech.environment;
 
+import org.graalvm.polyglot.HostAccess;
+
 /**
  *
  * @author Admin
  */
 public class Employee {
+	
 	private String empId = "";
 	private String name = "";
 	private int basicSalary = 0;
@@ -19,7 +22,7 @@ public class Employee {
 	private String algoRecommendation = "";
 	
 	
-
+	
 	public String getAlgoRecommendation() {
 		return algoRecommendation;
 	}
@@ -44,42 +47,52 @@ public class Employee {
 		this.empId = empId;
 	}
 
+	@HostAccess.Export
 	public String getName() {
 		return name;
 	}
 
+	@HostAccess.Export
 	public void setName(String name) {
 		this.name = name;
 	}
 
+	@HostAccess.Export
 	public int getBasicSalary() {
 		return basicSalary;
 	}
 
+	@HostAccess.Export
 	public void setBasicSalary(int basicSalary) {
 		this.basicSalary = basicSalary;
 	}
 
+	@HostAccess.Export
 	public int getTransportAllowance() {
 		return transportAllowance;
 	}
 
+	@HostAccess.Export
 	public void setTransportAllowance(int transportAllowance) {
 		this.transportAllowance = transportAllowance;
 	}
 
+	@HostAccess.Export
 	public int getMealAllowance() {
 		return mealAllowance;
 	}
 
+	@HostAccess.Export
 	public void setMealAllowance(int mealAllowance) {
 		this.mealAllowance = mealAllowance;
 	}
 
+	@HostAccess.Export
 	public int getTakeHomePay() {
 		return takeHomePay;
 	}
 
+	@HostAccess.Export
 	public void setTakeHomePay(int takeHomePay) {
 		this.takeHomePay = takeHomePay;
 	}

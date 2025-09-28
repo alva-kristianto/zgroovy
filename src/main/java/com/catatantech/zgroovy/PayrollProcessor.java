@@ -12,5 +12,5 @@ import com.catatantech.environment.TheAlgo;
  * @author Admin
  */
 public interface PayrollProcessor {
-	public String doProcess(Employee employee, TheAlgo algo);
+	public String doProcess(Employee employee, TheAlgo algo, Zmode mode);
 }

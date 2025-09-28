@@ -63,18 +63,7 @@
             <type>pom</type>
         </dependency>
                 
-        <!--
-        <dependency>
-            <groupId>org.graalvm.js</groupId>
-            <artifactId>js</artifactId>
-            <version>24.0.2</version>
-        </dependency>
-        <dependency>
-            <groupId>org.graalvm.js</groupId>
-            <artifactId>js-scriptengine</artifactId>
-            <version>24.0.2</version>
-        </dependency>
-        -->
+
         
         
         <!-- postgres -->
@@ -113,6 +102,11 @@
                 <plugin>
                     <artifactId>maven-surefire-plugin</artifactId>
                     <version>3.3.0</version>
+                    
+                    <configuration>
+                        <argLine>-XX:+EnableJVMCI</argLine>
+                    </configuration>
+                    
                 </plugin>
                 <plugin>
                     <artifactId>maven-jar-plugin</artifactId>

@@ -43,9 +43,12 @@ public class App {
 		
 		PayrollProcessor groovy = new DoGroovy();
 		PayrollProcessor graal = new DoGraal();
-		groovy.doProcess(emp1, algo);
-		graal.doProcess(emp2, algo);
 		
+		// groovy.doProcess(emp1, algo, Zmode.NORMAL);
+		// graal.doProcess(emp2, algo, Zmode.NORMAL);
+		
+		groovy.doProcess(emp1, algo, Zmode.SCRIPT);
+		graal.doProcess(emp2, algo, Zmode.SCRIPT);
 		
 		System.out.println("emp1 thp : " + emp1.getTakeHomePay());
 		System.out.println("emp2 thp : " + emp2.getTakeHomePay());
